@@ -99,3 +99,11 @@ input::placeholder {
   height: 50px;
   cursor: pointer;
 }
+
+.message ul li {
+  font-size: 60px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  list-style: none;
+  position: relative;
+}
